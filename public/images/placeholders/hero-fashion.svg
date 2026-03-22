@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1600" viewBox="0 0 1280 1600" fill="none">
+  <rect width="1280" height="1600" fill="#E8E1D7"/>
+  <rect x="94" y="72" width="1092" height="1456" rx="34" fill="#D8CCBC"/>
+  <path d="M254 1118C350 912 514 736 650 676C812 604 968 694 1030 834V1458H254V1118Z" fill="#B59A7D"/>
+  <circle cx="364" cy="430" r="146" fill="#EFE7DC"/>
+  <text x="118" y="1520" fill="#51463A" font-family="Arial, sans-serif" font-size="34" letter-spacing="5">HERO PLACEHOLDER</text>
+</svg>

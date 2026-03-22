@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1024" viewBox="0 0 1280 1024" fill="none">
+  <rect width="1280" height="1024" fill="#ECE2D6"/>
+  <rect x="84" y="84" width="1112" height="856" rx="34" fill="#D8C9B8"/>
+  <rect x="214" y="206" width="852" height="620" rx="36" fill="#BCA183"/>
+  <path d="M214 706C378 654 566 650 768 700C906 732 1010 772 1066 826H214V706Z" fill="#97775A"/>
+  <text x="126" y="898" fill="#4D4236" font-family="Arial, sans-serif" font-size="34" letter-spacing="5">STORY PLACEHOLDER B</text>
+</svg>

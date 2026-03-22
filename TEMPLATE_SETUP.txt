@@ -1,0 +1,26 @@
+Reusable Template Setup Checklist
+=================================
+
+Per-client configuration files:
+1) .env.local
+   - NEXT_PUBLIC_SUPABASE_URL
+   - NEXT_PUBLIC_SUPABASE_ANON_KEY
+   - SUPABASE_SERVICE_ROLE_KEY (server only)
+   - STRIPE_SECRET_KEY (optional for Stripe)
+   - STRIPE_WEBHOOK_SECRET (optional)
+
+2) supabase/schema.sql
+   - Run this SQL in the new Supabase project.
+   - Update table fields if the client needs extra product data.
+
+3) src/data/siteConfig.ts
+   - Update content text, product placeholders, navigation, and footer links.
+
+4) public/images/placeholders/*
+   - Replace placeholder images with the client brand assets.
+
+Optional integration points:
+- lib/supabaseClient.ts
+  Update or extend if the client requires a different auth flow.
+- app/api/checkout/prepare/route.ts
+  Extend if you add Stripe or other payment methods.

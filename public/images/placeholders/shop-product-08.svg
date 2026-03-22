@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" fill="none">
+  <rect width="900" height="1200" fill="#EEE4D8"/>
+  <rect x="58" y="58" width="784" height="1084" rx="28" fill="#D9CBB9"/>
+  <rect x="190" y="170" width="520" height="760" rx="44" fill="#B99E80"/>
+  <path d="M190 786C310 730 502 718 710 798V930H190V786Z" fill="#98795C"/>
+  <text x="96" y="1086" fill="#4D4236" font-family="Arial, sans-serif" font-size="30" letter-spacing="4">SHOP PLACEHOLDER 08</text>
+</svg>

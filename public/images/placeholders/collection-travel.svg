@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" fill="none">
+  <rect width="900" height="1200" fill="#EAE3D8"/>
+  <rect x="62" y="62" width="776" height="1076" rx="26" fill="#D5C7B6"/>
+  <rect x="190" y="220" width="520" height="680" rx="38" fill="#BCA284"/>
+  <path d="M190 784C330 706 496 698 710 784V902H190V784Z" fill="#9A7D5F"/>
+  <text x="94" y="1094" fill="#4D4236" font-family="Arial, sans-serif" font-size="30" letter-spacing="4">COLLECTION C</text>
+</svg>

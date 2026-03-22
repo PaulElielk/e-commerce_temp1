@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" fill="none">
+  <rect width="1200" height="1600" fill="#EFE6DA"/>
+  <rect x="86" y="86" width="1028" height="1428" rx="36" fill="#DBCBB6"/>
+  <rect x="220" y="260" width="760" height="920" rx="48" fill="#B2997C"/>
+  <path d="M220 980C380 900 620 900 980 980V1120H220V980Z" fill="#8F7156"/>
+  <text x="110" y="1500" fill="#4D4236" font-family="Arial, sans-serif" font-size="34" letter-spacing="5">DETAIL 03</text>
+</svg>
